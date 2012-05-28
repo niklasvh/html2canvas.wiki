@@ -1,1 +1,1 @@
-Welcome to the html2canvas wiki!!
+Welcome to the html2canvas wiki!
