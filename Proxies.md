@@ -1,0 +1,2 @@
+- [python](https://github.com/niklasvh/html2canvas-proxy)
+- [node.js](https://github.com/BugHerd/html2canvas-proxy-node)
