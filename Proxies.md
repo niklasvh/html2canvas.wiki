@@ -2,3 +2,4 @@
 - [node.js](https://github.com/BugHerd/html2canvas-proxy-node)
 - [php](https://github.com/brcontainer/html2canvas-php-proxy)
 - [c#](https://github.com/brcontainer/html2canvas-csharp-proxy)
+- [asp classic (vbscript)](https://github.com/brcontainer/html2canvas-asp-vbscript-proxy)
