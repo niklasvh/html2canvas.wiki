@@ -3,3 +3,4 @@
 - [php](https://github.com/brcontainer/html2canvas-php-proxy)
 - [asp.net (c#)](https://github.com/brcontainer/html2canvas-csharp-proxy)
 - [asp classic (vbscript)](https://github.com/brcontainer/html2canvas-asp-vbscript-proxy)
+- [python](https://github.com/brcontainer/html2canvas-python-proxy)
