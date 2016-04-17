@@ -102,6 +102,11 @@ The options variable is an `object` which accepts the following parameters:
 
 The preload function returns an object containing a few helper methods which can be used load more images or clean the DOM.
 
+### Tutorials and Examples
+[Taking Screenshot of Webpage (Video)](https://youtu.be/bYaZfItjCFg?list=PLbu98QxRH81IGmJ1IvjoIDKNvfXUQN0Do) <br>
+[Promise Polyfill with IE (Video)](https://youtu.be/tKDrWSW7XYA?list=PLbu98QxRH81IGmJ1IvjoIDKNvfXUQN0Do)<br>
+[Saving Screenshot as Image (Video)](https://youtu.be/-d2FeFiBvEo?list=PLbu98QxRH81IGmJ1IvjoIDKNvfXUQN0Do)<br>
+
 ### Parse
 
 To be continued...
