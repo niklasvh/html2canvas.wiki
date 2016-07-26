@@ -1,6 +1,5 @@
 - [python](https://github.com/niklasvh/html2canvas-proxy)
-- [node.js](https://github.com/BugHerd/html2canvas-proxy-node)
-- [node.js - alternative by niklasvh] (https://github.com/niklasvh/html2canvas-proxy-nodejs)
+- [node.js] (https://github.com/niklasvh/html2canvas-proxy-nodejs)
 - [php](https://github.com/brcontainer/html2canvas-php-proxy)
 - [asp.net (c#)](https://github.com/brcontainer/html2canvas-csharp-proxy)
 - [asp classic (vbscript)](https://github.com/brcontainer/html2canvas-asp-vbscript-proxy)
